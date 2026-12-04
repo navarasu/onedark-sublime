@@ -8,12 +8,12 @@ each with a light version.
 
 | Dark | Light |
 |------|-------|
-| One Dark Classic | One Light Classic |
-| One Darker | One Light Darker |
-| One Dark Cool | One Light Cool |
-| One Dark Deep | One Light Deep |
-| One Dark Warm | One Light Warm |
-| One Dark Warmer | One Light Warmer |
+| Dark | Light |
+| Darker | Darker Light |
+| Cool | Cool Light |
+| Deep | Deep Light |
+| Warm | Warm Light |
+| Warmer | Warmer Light |
 
 ## Install
 
@@ -25,8 +25,8 @@ To follow the system appearance, set a dark and a light scheme in your settings:
 ```json
 {
   "color_scheme": "auto",
-  "dark_color_scheme": "One Dark Classic.sublime-color-scheme",
-  "light_color_scheme": "One Light Classic.sublime-color-scheme"
+  "dark_color_scheme": "Packages/One Dark Classic/Dark.sublime-color-scheme",
+  "light_color_scheme": "Packages/One Dark Classic/Light.sublime-color-scheme"
 }
 ```
 
